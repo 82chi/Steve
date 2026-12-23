@@ -1,0 +1,11 @@
+{
+  "name": "steve-poc-fixture",
+  "private": true,
+  "version": "1.0.0",
+  "packageManager": "npm@10.9.3",
+  "scripts": {
+    "dev": "node server.cjs --port=45173 --mode=tree",
+    "dev:other": "node server.cjs --port=45174 --mode=tree",
+    "dev:burst": "node server.cjs --port=45173 --mode=burst"
+  }
+}

@@ -1,0 +1,15 @@
+node_modules/
+dist/
+test-results/
+playwright-report/
+captures/
+src-tauri/target/
+.poc-tests/
+
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12

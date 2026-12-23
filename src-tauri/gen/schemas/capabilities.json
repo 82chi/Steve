@@ -1,0 +1,1 @@
+{"main-window":{"identifier":"main-window","description":"Listen to Steve events in the local main window.","local":true,"windows":["main"],"permissions":["core:event:default"]}}
